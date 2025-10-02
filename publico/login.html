@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Login</title>
+   <style>
+
+    body {
+      background-color: #f2f2f2;
+      font-family: Arial, sans-serif;
+      text-align: center; 
+    }
+
+    .login-box {
+      margin: 0 auto;         
+      margin-top: 15%;        
+      width: 250px;           
+      padding: 20px;
+      background: #fff;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .login input {
+      width: 90%;
+      padding: 8px;
+      margin: 6px 0;
+    }
+
+    .login input[type="submit"] {
+      background: #4CAF50;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    .login input[type="submit"]:hover {
+      background: #45a049;
+    }
+  </style>
+</head>
+<body>
+  <div class="Login" >
+    <h2>Login do Sistema</h2>
+    <form action="http://localhost:3000/login" method="post" autocomplete="off">
+   
+    <input type="text" class="form-control" id="usuario" name="usuario" placeholder="Usuário" autocomplete="new-username" required><br><br>
+
+    <input type="password" class="form-control" id="senha" name="senha" placeholder="Senha" autocomplete="new-password" required><br><br>
+
+    <input type="submit" value="Entrar">
+    <input type="button" value="Voltar"  onclick="history.back()">
+
+  </form>
+</body>
+</html>

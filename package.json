@@ -1,0 +1,25 @@
+{
+  "name": "trabalho-final-ppi---mercado-de-livros-raros",
+  "version": "1.0.0",
+  "description": "Trabalho Final NodeJS /HTTP / FullStack / Frontend",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Lari30/Trabalho-Final-PPI---Mercado-de-Livros-Raros.git"
+  },
+  "author": "Larissa Santos",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Lari30/Trabalho-Final-PPI---Mercado-de-Livros-Raros/issues"
+  },
+  "homepage": "https://github.com/Lari30/Trabalho-Final-PPI---Mercado-de-Livros-Raros#readme",
+  "dependencies": {
+    "express": "^5.1.0",
+    "express-session": "^1.18.2"
+  }
+}

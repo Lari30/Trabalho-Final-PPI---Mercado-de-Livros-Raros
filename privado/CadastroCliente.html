@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Cadastro de Cliente </title>
+</head>
+<body>
+  <div>
+    <h1 class="text-center mt-5">Cadastro de Cliente - Mercado de Livros Raros</h1>
+  </div>
+
+  <div class="container w-50">
+    <form class="row g-3 needs-validation" novalidate>
+      
+      <!-- Nome completo -->
+      <div class="col-md-6">
+        <label for="nomeCompleto" class="form-label">Nome Completo</label>
+        <input type="text" class="form-control" id="nomeCompleto" name="nomeCompleto" required>
+        <div class="invalid-feedback">
+          Por favor, informe o nome completo.
+        </div>
+      </div>
+
+      <!-- E-mail -->
+      <div class="col-md-6">
+        <label for="emailCliente" class="form-label">E-mail</label>
+        <input type="email" class="form-control" id="emailCliente" name="emailCliente" required>
+        <div class="invalid-feedback">
+          Por favor, informe um e-mail válido.
+        </div>
+      </div>
+
+      <!-- CPF -->
+      <div class="col-md-6">
+        <label for="cpfCliente" class="form-label">CPF</label>
+        <input type="text" class="form-control" id="cpfCliente" name="cpfCliente" required>
+        <div class="invalid-feedback">
+          Por favor, informe o CPF.
+        </div>
+      </div>
+
+      <!-- Telefone -->
+      <div class="col-md-6">
+        <label for="telefoneCliente" class="form-label">Telefone</label>
+        <input type="text" class="form-control" id="telefoneCliente" name="telefoneCliente" required>
+        <div class="invalid-feedback">
+          Por favor, informe um telefone válido.
+        </div>
+      </div>
+
+      <!-- Endereço -->
+      <div class="col-md-6">
+        <label for="cidadeCliente" class="form-label">Cidade</label>
+        <input type="text" class="form-control" id="cidadeCliente" name="cidadeCliente" required>
+        <div class="invalid-feedback">
+          Informe a cidade.
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <label for="estadoCliente" class="form-label">Estado</label>
+        <select class="form-select" id="estadoCliente" name="estadoCliente" required>
+          <option selected disabled value="">Escolha...</option>
+          <option>SP</option>
+          <option>RJ</option>
+          <option>MG</option>
+          <option>RS</option>
+          <option>BA</option>
+          <option>...</option>
+        </select>
+        <div class="invalid-feedback">
+          Selecione o estado.
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <label for="cepCliente" class="form-label">CEP</label>
+        <input type="text" class="form-control" id="cepCliente" name="cepCliente" required>
+        <div class="invalid-feedback">
+          Informe um CEP válido.
+        </div>
+      </div>
+
+      <!-- Preferências -->
+      <div class="col-md-12">
+        <label class="form-label">Preferências Literárias</label><br>
+        <div class="form-check form-check-inline">
+          <input class="form-check-input" type="checkbox" id="preferencia1" value="literaturaClassica">
+          <label class="form-check-label" for="preferencia1">Literatura Clássica</label>
+        </div>
+        <div class="form-check form-check-inline">
+          <input class="form-check-input" type="checkbox" id="preferencia2" value="ficcao">
+          <label class="form-check-label" for="preferencia2">Ficção</label>
+        </div>
+        <div class="form-check form-check-inline">
+          <input class="form-check-input" type="checkbox" id="preferencia3" value="historicos">
+          <label class="form-check-label" for="preferencia3">Históricos</label>
+        </div>
+      </div>
+
+      <!-- Aceite -->
+      <div class="col-12">
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" value="" id="invalidCheck" required>
+          <label class="form-check-label" for="invalidCheck">
+            Concordo com os termos e condições
+          </label>
+          <div class="invalid-feedback">
+            Você deve aceitar antes de enviar.
+          </div>
+        </div>
+      </div>
+
+      <!-- Botão -->
+      <div class="col-12">
+        <button class="btn btn-primary" type="submit">Cadastrar Cliente</button>
+      </div>
+    </form>
+  </div>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</html>
